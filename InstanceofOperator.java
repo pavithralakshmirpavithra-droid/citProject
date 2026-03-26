@@ -13,7 +13,7 @@ public class InstanceofOperator {
 
         System.out.println(an instanceof Animal);
         System.out.println(as instanceof Animal);
-        System.out.println(tg instanceof Animal);
+        System.out.println(tg instanceof Tiger);
 
         
     }
